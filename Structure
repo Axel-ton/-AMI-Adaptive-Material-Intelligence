@@ -1,0 +1,7 @@
+AMI/
+├── README.md        ← public-facing concept (what you already have)
+├── WHITEPAGE.md     ← neutral framing / context page
+├── DISCLAIMER.md
+├── LICENSE.md
+└── docs/
+    └── background.md  (optional later)

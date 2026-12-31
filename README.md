@@ -1,124 +1,33 @@
-# AMI — Adaptive Material Intelligence
+# Adaptive Material Intelligence (AMI)
 
-**Status:** Concept / Research Framing  
-**Author:** Originated through independent conceptual exploration and dialogue  
-**License:** Conceptual / Open Discussion (no implementation claims)
-
----
+> **Type:** Concept / research framing · **Implementation:** None claimed
 
 ## Overview
 
-**Adaptive Material Intelligence (AMI)** is a conceptual framework exploring how intelligence, computation, and information flow can emerge from **material structure itself**, rather than being confined to traditional centralized hardware.
+Adaptive Material Intelligence (AMI) explores whether material structure and distributed physical interactions could contribute to sensing, information routing, resilience, and forms of structural computation.
 
-AMI draws inspiration from **natural systems**—especially spider webs, honeycombs, neural tissue, and geological structures—where resilience, efficiency, and adaptability arise from **distributed, non-linear organization** instead of rigid, top-down design.
+The concept draws analogies from spider webs, honeycombs, neural tissue, and geological structures. These analogies are prompts for research, not evidence that a material already implements general intelligence.
 
-This repository exists to **document the idea**, provide a shared language for discussion, and invite interdisciplinary thought—not to claim ownership over nature, physics, or existing technologies.
+## Purpose of this repository
 
----
+This is the longer-form research framing and concept record. The shorter executive summary is maintained in [ami-concept](https://github.com/Axel-ton/ami-concept). The two repositories are intentionally distinguished; neither is a software implementation.
 
-## Core Insight
+## How to use
 
-> Intelligence does not need to move in straight lines or live inside boxes.  
-> It can emerge from structure, tension, and interaction.
+1. Read the concept and its limitations.
+2. Separate analogy, hypothesis, established science, and experimentally demonstrated results.
+3. Use the framework to formulate falsifiable research questions.
+4. Record references, experimental methods, negative results, and limitations in future research additions.
+5. Do not describe conceptual examples as working technology.
 
-In nature:
-- A spider web routes vibration through many paths
-- A honeycomb forms perfect geometry without a blueprint
-- A brain survives damage through redundancy and plasticity
-- Geological materials retain memory through stress and structure
+There is no application, package, or runtime to install.
 
-AMI proposes that **future intelligent systems may behave similarly**—not as rigid machines, but as adaptive meshes embedded in material space.
+## Research path
 
----
+A credible technical prototype would require a narrow hypothesis, measurable outcome, selected material/system, instrumentation, controls, and independent replication. Timeline depends on the chosen experimental domain; no responsible delivery estimate can be made from the current conceptual documentation alone.
 
-## Key Principles
+## License and rights
 
-### 1. Distributed Intelligence
-No single point of control.  
-Function emerges from many small interactions.
+The repository currently contains a CC0 1.0 Universal dedication file (named `LICENSE CCO 4.0`, which is a misleading filename). CC0 is a public-domain dedication, not a restrictive attribution-only license. It may permit broad reuse, including commercial reuse, subject to legal limits and third-party rights. Review that dedication carefully before relying on it.
 
-### 2. Non-Linear Information Flow
-Information travels through multiple overlapping paths, increasing resilience and adaptability.
-
-### 3. Structural Computation
-The *shape, composition, and tension* of materials contribute directly to sensing, routing, and response.
-
-### 4. Self-Reinforcement and Repair
-Damage or stress becomes information, guiding where systems adapt or reinforce themselves.
-
-### 5. Minimal Mass, Maximum Function
-Inspired by spider webs and thin-film materials: efficiency through structure, not bulk.
-
----
-
-## Why Spider Webs?
-
-Spider webs are often overlooked because they appear messy or fragile. In reality, they are:
-- Highly resilient
-- Extremely material-efficient
-- Naturally fault-tolerant
-- Sensitive to environmental change
-
-A broken strand does not collapse the system.  
-Signals reroute.  
-The structure adapts.
-
-AMI uses the spider web as a **metaphor for intelligent infrastructure**, not a literal machine.
-
----
-
-## What AMI Is *Not*
-
-- Not a weapons system  
-- Not a military installation  
-- Not a secret technology  
-- Not a finished product  
-- Not a claim of proprietary ownership over nature-inspired ideas  
-
-AMI is a **conceptual lens**—a way of thinking about how future systems *could* evolve.
-
----
-
-## Potential Civilian Application Domains (Conceptual)
-
-- Resilient computing infrastructure  
-- Climate-robust architecture  
-- Disaster-resistant communication systems  
-- Material-integrated sensing  
-- Energy-efficient data structures  
-- Long-term archival and memory systems  
-
-These are **discussion domains**, not deployment plans.
-
----
-
-## Why This Repository Exists
-
-Human systems value **documentation, naming, and timestamped articulation**.  
-This repository exists to mark the moment an idea was clearly expressed and shared.
-
-Ideas grow stronger through clarity—not secrecy.
-
----
-
-## Invitation
-
-AMI is intentionally left open-ended.
-
-Readers are invited to:
-- Think across disciplines
-- Explore nature-inspired systems
-- Question assumptions about how intelligence must be built
-- Use this framework as inspiration, not instruction
-
----
-
-## Closing Thought
-
-> Nature does not optimize for speed alone.  
-> It optimizes for survival, adaptability, and continuity.
-
-Adaptive Material Intelligence asks:
-**What would our systems look like if we did the same?**
-
----
+Do not assume the short summary repository uses the same license: its separate `LICENSE.md` states CC BY 4.0.

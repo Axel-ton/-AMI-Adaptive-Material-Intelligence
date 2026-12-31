@@ -31,3 +31,11 @@ A credible technical prototype would require a narrow hypothesis, measurable out
 The repository currently contains a CC0 1.0 Universal dedication file (named `LICENSE CCO 4.0`, which is a misleading filename). CC0 is a public-domain dedication, not a restrictive attribution-only license. It may permit broad reuse, including commercial reuse, subject to legal limits and third-party rights. Review that dedication carefully before relying on it.
 
 Do not assume the short summary repository uses the same license: its separate `LICENSE.md` states CC BY 4.0.
+
+---
+
+## Portfolio and collaboration
+
+This project is part of the [Eric Wesley Axelton technology and creative portfolio](https://github.com/Axel-ton/Axelton-Lab/blob/main/PORTFOLIO.md), organized under the Get-It, Got It, Gone! LLC (GIGG LLC) business umbrella. Project maturity, implementation status, ownership, and permissions must be evaluated against the artifacts and applicable license terms; a portfolio listing is not a claim of production readiness or a blanket commercial license.
+
+For scoped technical evaluation, licensing, integration, co-development, or partnership inquiries, see [Commercial Engagement](https://github.com/Axel-ton/Axelton-Lab/blob/main/COMMERCIAL_ENGAGEMENT.md) or contact [LilTundraOfficial@proton.me](mailto:LilTundraOfficial@proton.me).
